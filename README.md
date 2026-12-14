@@ -1,6 +1,13 @@
 # Song Transition System
 
-This project analyzes two songs, chooses compatible sections, and renders a crossfade between them.
+**EECS 351 · Group 7**
+
+- Aaron Chen
+- Tashina Lake
+- Kendall Brianne Marbury
+- Jeffrey Zou
+
+This project analyzes two songs, chooses compatible sections, and renders a crossfade between them. It uses DSP tools including short-time Fourier transforms, beat detection, chroma analysis, cross-correlation, and filtering to compare and align the songs.
 
 ## Architecture
 
