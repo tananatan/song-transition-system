@@ -17,18 +17,30 @@ Songs -> analysis.py -> scoring.py -> render.py -> transition audio
 
 ## Run
 
-Requirements: Python 3.9+ and `ffmpeg` on your PATH. From the project folder:
+Requirements: Python 3.9+ and `ffmpeg` on your PATH. Open a terminal in the project folder.
 
-1. Install dependencies:
+1. Create and activate a virtual environment and install dependencies:
+
+   **macOS (Terminal):**
 
    ```bash
-   python3 -m pip install -r requirements.txt
+   python3 -m venv .venv
+   source .venv/bin/activate
+   python -m pip install -r requirements.txt
    ```
 
-2. Run the included example (song A plays first):
+   **Windows (Command Prompt):**
+
+   ```cmd
+   py -3 -m venv .venv
+   .venv\Scripts\activate.bat
+   python -m pip install -r requirements.txt
+   ```
+
+2. With the virtual environment active, run the included example (song A plays first):
 
    ```bash
-   python3 run_pipeline.py "The Weeknd - São Paulo (Official Audio).mp3" "Rihanna - We Found Love (Audio) ft. Calvin Harris.mp3" --out results/sao_paulo --name-a "Sao Paulo" --name-b "We Found Love"
+   python run_pipeline.py "The Weeknd - São Paulo (Official Audio).mp3" "Rihanna - We Found Love (Audio) ft. Calvin Harris.mp3" --out results/sao_paulo --name-a "Sao Paulo" --name-b "We Found Love"
    ```
 
 3. Listen to `results/sao_paulo/transition_recommended.mp3`. The scores and transition timing are in `results/sao_paulo/summary.json`.
